@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ginger Tugboat</title>
+</head>
+<body>
+
+<h1>🚢 Ginger Tugboat</h1>
+<p>Welcome to the match simulator.</p>
+<h2>{{ team_a.name }} vs {{ team_b.name }}</h2>
+<p>
+    {{ team_a.name }}: {{ result.team_a_score }}<br>
+    {{ team_b.name }}: {{ result.team_b_score }}
+</p>
+{% if result.winner %}
+    <h3>Winner: {{ result.winner.name }}</h3>
+{% else %}
+    <h3>Draw</h3>
+{% endif %}
+</body>
+</html>
